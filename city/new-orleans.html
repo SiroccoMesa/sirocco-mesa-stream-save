@@ -4,6 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>New Orleans — Sirocco Mesa</title>
+<meta name="description" content="Listen to Blue Polarity by Sirocco Mesa, late-night blues, jazz and funk for the river city in New Orleans, plus free admission to the Historic New Orleans Collection.">
 <link rel="canonical" href="https://siroccomesa.github.io/sirocco-mesa-stream-save/city/new-orleans.html">
 <style>
   :root { --bg:#0f0f0f; --fg:#f5f5f5; --muted:#b0b0b0; --accent:#c4a574; --card:#1a1a1a; --line:#2a2a2a; }
@@ -26,6 +27,15 @@
   a.deal { display:block; background:var(--card); color:var(--fg); text-decoration:none; padding:14px 16px; border-radius:12px; margin:0 0 10px; border:1px solid var(--line); }
   a.deal strong { display:block; font-size:0.95rem; }
   a.deal span { display:block; color:var(--muted); font-size:0.8rem; margin-top:4px; }
+
+  a.btn.alt { background:transparent; }
+  a.btn.save { background:#15130f; border-color:#3a3226; }
+  .gear { margin:28px 0 8px; padding-top:20px; border-top:1px solid var(--line); }
+  .gear h2 { font-size:0.78rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 6px; }
+  .gear .lead { font-size:0.8rem; margin:0 0 12px; }
+  a.gearlink { display:block; background:var(--card); color:var(--fg); text-decoration:none; padding:14px 16px; border-radius:12px; margin:0 0 10px; border:1px solid var(--line); }
+  a.gearlink strong { display:block; font-size:0.95rem; }
+  a.gearlink span { display:block; color:var(--muted); font-size:0.8rem; margin-top:4px; }
 </style>
 <script data-goatcounter="https://siroccomesa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -34,12 +44,19 @@
   <div class="brand">Sirocco Mesa — New Orleans</div>
   <h1>Tonight’s Sound</h1>
   <p>Humid porch nights — late-night blues, jazz and funk for the river city after the parade fades.</p>
-  <a class="btn primary" href="https://siroccomesa.github.io/sirocco-mesa-stream-save/velvet-voodoo.html?src=city_new-orleans" data-goatcounter-click="music-fuego-de-medianoche-duende-azul-new-orleans" target="_blank" rel="noopener noreferrer">
-    <em>Listen now</em>
-    <strong>Velvet Voodoo</strong>
-    <span>Blues / Jazz / Funk</span>
+  <a class="btn primary" href="https://open.spotify.com/track/4WovOiH1tqojMvuDR4GT6e" data-goatcounter-click="city-new-orleans-spotify-stream" target="_blank" rel="noopener noreferrer">
+    <em>Stream on Spotify</em>
+    <strong>Blue Polarity</strong>
+    <span>Velvet Voodoo</span>
   </a>
-  <p><a class="more" href="../index.html">Explore more →</a></p>
+  <a class="btn save" href="https://open.spotify.com/track/4WovOiH1tqojMvuDR4GT6e" data-goatcounter-click="city-new-orleans-spotify-playlist" target="_blank" rel="noopener noreferrer">
+    <strong>Save it to your playlist</strong>
+  </a>
+  <a class="btn alt" href="https://www.youtube.com/@SiroccoMesa" data-goatcounter-click="city-new-orleans-youtube" target="_blank" rel="noopener noreferrer">
+    <strong>Watch on YouTube</strong>
+  </a>
+  <p><a class="more" href="../velvet-voodoo.html?src=city_new-orleans" data-goatcounter-click="city-new-orleans-hub" target="_blank" rel="noopener noreferrer">More from Velvet Voodoo →</a>
+  &nbsp;·&nbsp; <a class="more" href="../index.html">Explore more →</a></p>
 
   <section class="local" aria-label="Local in New Orleans">
     <h2>Local in New Orleans</h2>
@@ -57,6 +74,33 @@
       <span>Transport</span>
     </a>
   </section>
+  <section class="gear" aria-label="Listening gear">
+    <h2>Listening gear (optional)</h2>
+    <p class="lead">As an Amazon Associate I earn from qualifying purchases.</p>
+    <a class="gearlink" href="https://www.amazon.com/dp/B0FQFB8FMG?tag=smhub0f-20" data-goatcounter-click="aff-city-new-orleans-airpods-pro-3" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <strong>AirPods Pro 3</strong>
+      <span>Music first. If you'd like earbuds for it, this is the pair we point listeners to. (paid link)</span>
+    </a>
+    <a class="gearlink" href="https://www.amazon.com/dp/B0HJB69GJL?tag=smhub0f-20" data-goatcounter-click="aff-city-new-orleans-airpods-5" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <strong>AirPods 5</strong>
+      <span>Another option. (paid link)</span>
+    </a>
+  </section>
 </main>
+<script>
+(function () {
+  try {
+    var s = new URLSearchParams(location.search).get("src") || "";
+    if (!/^[A-Za-z0-9_-]{1,80}$/.test(s)) return;
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({ path: "city-new-orleans-landing-" + s, title: "city landing src", event: true });
+        }
+      }, 800);
+    });
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
